@@ -1,5 +1,3 @@
-# 使用 blockly.json 自訂積木
-
 如果尚未了解 PAIA Desktop 中提供了哪些積木讓使用者可以遊玩遊戲，可以先參考 [基礎積木介紹](https://docs.paia-arena.com/zh-tw/paia-desktop/basic-block)。
 
 開發者目前只需要建立一個名為 blockly.json 的檔案在遊戲的根目錄，就可以自訂這些積木，以下將詳列 blockly.json 中可以包含的欄位，請注意每一個欄位對應的都必須是一個陣列。
