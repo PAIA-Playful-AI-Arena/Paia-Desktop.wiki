@@ -88,7 +88,13 @@ class MLPlay:
 請為這個回傳的字典中的每一個需要的鍵值在 `"ACTION_VALUE"` 的陣列中，新增一個格式為 `[鍵值, 數值類型, 預設數值, 英文描述, 中文描述]` 的陣列，其中 `數值類型` 可以是 `NUMBER` 或是 `STRING`，範例如下：
 ```json
 "ACTION_VALUE": [
-    ["left_PWM", "NUMBER", 100, "左輪轉速", "left PWM"],
-    ["right_PWM", "NUMBER", 100, "右輪轉速", "right PWM"]
+    ["left_PWM", "NUMBER", 100, "left PWM", "左輪轉速"],
+    ["right_PWM", "NUMBER", 100, "right PWM", "右輪轉速"]
 ]
+```
+
+以上範例預設將在 Python 程式碼中回傳字典
+
+```python
+{"left_PWM": 100, "right_PWM": 100}
 ```
